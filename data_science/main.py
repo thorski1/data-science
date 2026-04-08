@@ -18,7 +18,7 @@ _PACKAGE = "data-science"
 _PACKS_DIR = str(_HERE / "skill-packs")
 _WEB = "--web" in sys.argv
 
-PACKS = []  # Will be populated as packs are added
+PACKS = ["","pandas_101","stats_basics"]  # Will be populated as packs are added
 
 def _web(pack_name, port=8080):
     from engine.web.server import serve
